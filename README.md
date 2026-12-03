@@ -299,7 +299,7 @@ After deployment, users can access the dashboard through a public Streamlit appl
 
 Machine Learning | Python | Data Science | Streamlit
 
-GitHub: 
+GitHub: https://github.com/nagavedasreethota012-lgtm/ML_Automation-Project/tree/main
 
 LinkedIn: www.linkedin.com/in/naga-vedasree-thota-056388279
 ---
