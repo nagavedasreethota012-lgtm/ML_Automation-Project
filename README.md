@@ -287,7 +287,7 @@ http://172.30.17.10:8501/#confusion-matrix
 
 The application can be deployed using **Streamlit Community Cloud**.
 
-Deployment platform: https://share.streamlit.io/
+Deployment platform: https://mlautomation-project-3cjnackshqfxz7vqpmz39k.streamlit.app/
 
 After deployment, users can access the dashboard through a public Streamlit application URL.
 
